@@ -121,10 +121,16 @@
                   </thead>
 
                   <tbody role="rowgroup">
+                  {%- assign prev_box_id = '' -%}
                     {%- for item in cart.items -%}
+                  {%- assign box_id = item.properties['_box_id'] -%}
+                  {%- if box_id != blank and box_id != prev_box_id -%}
+                    {%- render 'cart-box-header', box_id: box_id, cart: cart -%}
+                  {%- endif -%}
+                  {%- assign prev_box_id = box_id -%}
                       <tr
                         id="CartDrawer-Item-{{ item.index | plus: 1 }}"
-                        class="cart-item{% if item.parent_relationship.parent != null %} cart-item__nested-line{% endif %}"
+                        class="cart-item{% if item.parent_relationship.parent != null %} cart-item__nested-line{% endif %}{% if box_id != blank %} cart-item--boxed{% endif %}"
                         role="row"
                         {% if item.parent_relationship.parent != null %}
                           aria-label="{{- 'products.product.nested_label' | t: title: item.product.title, parent_title: item.parent_relationship.parent.title | escape -}}"

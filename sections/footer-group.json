@@ -13,8 +13,28 @@
   "sections": {
     "footer": {
       "type": "footer",
+      "blocks": {
+        "text_hKEQYc": {
+          "type": "text",
+          "settings": {
+            "heading": "&nbsp;RB Shield&nbsp;",
+            "subtext": "<p>Protective fight gear for MMA, boxing and Muay Thai. Train hard, stay safe.</p>"
+          }
+        },
+        "link_list_RXWTLr": {
+          "type": "link_list",
+          "settings": {
+            "heading": "&nbsp;Help&nbsp;",
+            "menu": "footer"
+          }
+        }
+      },
+      "block_order": [
+        "text_hKEQYc",
+        "link_list_RXWTLr"
+      ],
       "settings": {
-        "color_scheme": "scheme-1",
+        "color_scheme": "scheme-29f0c263-b462-4032-a442-bcfdf58c5c1e",
         "newsletter_enable": true,
         "newsletter_heading": "Subscribe to our emails",
         "enable_follow_on_shop": true,

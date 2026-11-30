@@ -1,0 +1,20 @@
+{%- liquid
+  assign box_total = 0
+  assign box_count = 0
+  for line in cart.items
+    if line.properties['_box_id'] == box_id
+      assign box_total = box_total | plus: line.final_line_price
+      assign box_count = box_count | plus: line.quantity
+      assign box_label = line.properties['Box']
+    endif
+  endfor
+-%}
+<tr class="cart-box-header">
+  <td colspan="5">
+    <div class="cart-box-header__inner">
+      <span class="cart-box-header__name">{{ box_label | escape }}</span>
+      <span class="cart-box-header__meta">{{ box_count }} items · {{ box_total | money }}</span>
+      <button type="button" class="cart-box-header__remove" data-remove-box="{{ box_id | escape }}">Remove box</button>
+    </div>
+  </td>
+</tr>

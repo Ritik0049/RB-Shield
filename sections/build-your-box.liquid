@@ -1,0 +1,90 @@
+{{ 'build-your-box.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'build-your-box.js' | asset_url }}" defer="defer"></script>
+
+<div class="color-{{ section.settings.color_scheme }} gradient">
+  <build-your-box
+    class="byb page-width"
+    data-box-size="{{ section.settings.box_size }}"
+    data-box-name="{{ section.settings.box_name | escape }}"
+    data-money-format="{{ shop.money_format | escape }}"
+  >
+    <div class="byb__intro">
+      <h1 class="h1">{{ section.settings.heading | escape }}</h1>
+      {{ section.settings.text }}
+    </div>
+
+    {%- if section.settings.collection == blank -%}
+      <p>Pick a collection for this section in the theme editor.</p>
+    {%- else -%}
+      <div class="byb__layout">
+        <ul class="byb__grid" role="list">
+          {%- for product in section.settings.collection.products limit: 24 -%}
+            {%- assign variant = product.selected_or_first_available_variant -%}
+            <li class="byb__card{% unless product.available %} is-sold-out{% endunless %}">
+              <div class="byb__media">
+                {%- if product.featured_image -%}
+                  {{ product.featured_image | image_url: width: 600 | image_tag: loading: 'lazy', widths: '300, 450, 600', sizes: '(min-width: 990px) 20vw, 50vw', alt: product.title }}
+                {%- endif -%}
+              </div>
+              <div class="byb__info">
+                <h2 class="byb__name h4">{{ product.title | escape }}</h2>
+
+                {%- unless product.has_only_default_variant -%}
+                  <label class="visually-hidden" for="Variant-{{ section.id }}-{{ product.id }}">Option for {{ product.title | escape }}</label>
+                  <select id="Variant-{{ section.id }}-{{ product.id }}" class="byb__variant" data-variant-select>
+                    {%- for v in product.variants -%}
+                      <option value="{{ v.id }}" data-price-cents="{{ v.price }}" {% unless v.available %}disabled{% endunless %} {% if v == variant %}selected{% endif %}>
+                        {{ v.title | escape }}{% unless v.available %} (sold out){% endunless %}
+                      </option>
+                    {%- endfor -%}
+                  </select>
+                {%- endunless -%}
+
+                <p class="byb__price" data-price>{{ variant.price | money }}</p>
+
+                {%- if product.available -%}
+                  <button type="button" class="button button--secondary byb__toggle"
+                    data-toggle
+                    data-product-id="{{ product.id }}"
+                    data-variant-id="{{ variant.id }}"
+                    data-price-cents="{{ variant.price }}"
+                    data-title="{{ product.title | escape }}"
+                    data-image="{% if product.featured_image %}{{ product.featured_image | image_url: width: 120 }}{% endif %}"
+                    aria-pressed="false">Add to box</button>
+                {%- else -%}
+                  <p class="byb__soldout">Sold out</p>
+                {%- endif -%}
+              </div>
+            </li>
+          {%- endfor -%}
+        </ul>
+
+        <aside class="byb__summary" aria-labelledby="BoxSummary-{{ section.id }}">
+          <h2 id="BoxSummary-{{ section.id }}" class="h3">Your {{ section.settings.box_name | escape }}</h2>
+          <p data-count aria-live="polite">0 of {{ section.settings.box_size }} picked</p>
+          <ol class="byb__slots" data-slots role="list"></ol>
+          <p class="byb__total">Total: <strong data-total>{{ 0 | money }}</strong></p>
+          <button type="button" class="button byb__add" data-add disabled>Pick {{ section.settings.box_size }} items</button>
+          <p class="byb__error" data-error role="alert" hidden></p>
+        </aside>
+      </div>
+    {%- endif -%}
+  </build-your-box>
+</div>
+
+{% schema %}
+{
+  "name": "Build your box",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Build your fight kit" },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Pick any 3 pieces of gear. We pack them together as one kit.</p>" },
+    { "type": "collection", "id": "collection", "label": "Products to choose from" },
+    { "type": "range", "id": "box_size", "label": "Items per box", "min": 2, "max": 6, "step": 1, "default": 3 },
+    { "type": "text", "id": "box_name", "label": "Box name (shown in cart)", "default": "Fight Kit" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "presets": [{ "name": "Build your box" }]
+}
+{% endschema %}

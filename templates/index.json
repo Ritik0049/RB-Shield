@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "image_banner": {
@@ -6,56 +15,64 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Browse our latest products",
+            "heading": "&nbsp;Gear that has your back&nbsp;",
             "heading_size": "h0"
+          }
+        },
+        "text_xTBM79": {
+          "type": "text",
+          "settings": {
+            "text": "&nbsp;Protective fight gear for MMA, boxing and Muay Thai.&nbsp;",
+            "text_style": "body"
           }
         },
         "button": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "Shop all",
-            "button_link_1": "shopify://collections/all",
+            "button_label_1": "Shop all Build your fight kit",
+            "button_link_1": "shopify://pages/build-your-box",
             "button_style_secondary_1": true,
-            "button_label_2": "",
-            "button_link_2": "",
+            "button_label_2": "Shop the gear",
+            "button_link_2": "shopify://collections/fight-kit",
             "button_style_secondary_2": false
           }
         }
       },
       "block_order": [
         "heading",
+        "text_xTBM79",
         "button"
       ],
       "settings": {
+        "image": "shopify://shop_images/pexels-alexapopovich-16552820.jpg",
         "image_overlay_opacity": 40,
         "image_height": "large",
-        "desktop_content_position": "bottom-center",
-        "show_text_box": false,
         "image_behavior": "none",
+        "desktop_content_position": "middle-left",
         "desktop_content_alignment": "center",
-        "color_scheme": "scheme-3",
-        "mobile_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-29f0c263-b462-4032-a442-bcfdf58c5c1e",
         "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
         "show_text_below": false
       }
     },
     "featured_collection": {
       "type": "featured-collection",
       "settings": {
-        "title": "Featured products",
+        "collection": "fight-kit",
+        "products_to_show": 8,
+        "title": "&nbsp;Fight Kit essentials&nbsp;",
         "heading_size": "h2",
         "description": "",
         "show_description": false,
         "description_style": "body",
-        "collection": "all",
-        "products_to_show": 8,
-        "columns_desktop": 4,
-        "color_scheme": "scheme-1",
+        "columns_desktop": 3,
+        "enable_desktop_slider": false,
         "full_width": false,
         "show_view_all": true,
         "view_all_style": "solid",
-        "enable_desktop_slider": false,
-        "swipe_on_mobile": false,
+        "color_scheme": "scheme-1",
         "image_ratio": "adapt",
         "image_shape": "default",
         "show_secondary_image": true,
@@ -63,13 +80,118 @@
         "show_rating": false,
         "quick_add": "none",
         "columns_mobile": "2",
+        "swipe_on_mobile": false,
         "padding_top": 44,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_gHcDVW": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_L6tXyF": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<p>Built to protect: Dense foam, double straps and stitching that survives real sessions.<br/><br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_R9CxeL": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<p>Pick any 3, done: Build your own fight kit in one click. We pack it together.<br/><br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_dpVcnn": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<p>Free shipping over ₹2,999: Across India, on every fight kit.</p><h4></h4>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_L6tXyF",
+        "column_R9CxeL",
+        "column_dpVcnn"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "&nbsp;Why RB Shield&nbsp;",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "color_scheme": "scheme-cd663ee3-c65c-4819-8455-55de173e028e",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_9FUhka": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_XGLWYr": {
+          "type": "heading",
+          "settings": {
+            "heading": "Build your own fight kit&nbsp;",
+            "heading_size": "h1"
+          }
+        },
+        "text_R9rK8N": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Pick any 3 pieces. We pack them together, ready for your first session.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_ryWyJV": {
+          "type": "button",
+          "settings": {
+            "button_label": "Start building",
+            "button_link": "shopify://pages/build-your-box",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_XGLWYr",
+        "text_R9rK8N",
+        "button_ryWyJV"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/mma-gear-flat-lay-photo.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "scheme-89002e8c-224d-42c7-b124-91cca0c43651",
+        "color_scheme": "",
+        "padding_top": 36,
         "padding_bottom": 36
       }
     }
   },
   "order": [
     "image_banner",
-    "featured_collection"
+    "featured_collection",
+    "multicolumn_gHcDVW",
+    "image_with_text_9FUhka"
   ]
 }

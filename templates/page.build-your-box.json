@@ -1,0 +1,27 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "build-your-box",
+      "settings": {
+        "heading": "Build your fight kit",
+        "text": "<p>Pick any 3 pieces of gear. We pack them together as one kit.</p>",
+        "collection": "fight-kit",
+        "box_size": 3,
+        "box_name": "Fight Kit",
+        "color_scheme": ""
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

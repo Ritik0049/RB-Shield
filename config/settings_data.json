@@ -110,7 +110,7 @@
     "brand_description": "<p></p>",
     "brand_image_width": 100,
     "social_facebook_link": "",
-    "social_instagram_link": "",
+    "social_instagram_link": "https://instagram.com",
     "social_youtube_link": "",
     "social_tiktok_link": "",
     "social_twitter_link": "",
@@ -201,10 +201,10 @@
       },
       "scheme-69a80fb9-34ad-49b5-84ac-484116a83007": {
         "settings": {
-          "background": "#F4F2EE",
+          "background": "#f4f2ee",
           "background_gradient": "",
           "text": "#111214",
-          "button": "#D62828",
+          "button": "#d62828",
           "button_label": "#ffffff",
           "secondary_button_label": "#111214",
           "shadow": "#111214"
@@ -214,31 +214,31 @@
         "settings": {
           "background": "#111214",
           "background_gradient": "",
-          "text": "#F4F2EE",
-          "button": "#D62828",
+          "text": "#f4f2ee",
+          "button": "#d62828",
           "button_label": "#ffffff",
-          "secondary_button_label": "#F4F2EE",
+          "secondary_button_label": "#f4f2ee",
           "shadow": "#111214"
         }
       },
       "scheme-89002e8c-224d-42c7-b124-91cca0c43651": {
         "settings": {
-          "background": "#D62828",
+          "background": "#d62828",
           "background_gradient": "",
-          "text": "#FFFFFF",
+          "text": "#ffffff",
           "button": "#111214",
           "button_label": "#ffffff",
-          "secondary_button_label": "#FFFFFF",
+          "secondary_button_label": "#ffffff",
           "shadow": "#111214"
         }
       },
       "scheme-cd663ee3-c65c-4819-8455-55de173e028e": {
         "settings": {
-          "background": "#E7E4DE",
+          "background": "#e7e4de",
           "background_gradient": "",
           "text": "#111214",
           "button": "#111214",
-          "button_label": "#F4F2EE",
+          "button_label": "#f4f2ee",
           "secondary_button_label": "#111214",
           "shadow": "#111214"
         }

@@ -1,0 +1,45 @@
+/* RB Shield: brand layer on top of Dawn.
+   Kept in its own file so Dawn's base.css stays untouched
+   and future Dawn updates merge cleanly. */
+
+/* Nav: uppercase condensed, like gym signage */
+.header__menu-item,
+.menu-drawer__menu-item {
+  font-family: var(--font-heading-family);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* Current page / hover: red bar under the link instead of a plain underline */
+.header__menu-item:hover span,
+.header__active-menu-item {
+  text-decoration: none;
+  box-shadow: inset 0 -2px 0 rgb(var(--color-button));
+}
+
+/* Mobile drawer: bigger tap targets, red for the current page */
+.menu-drawer__menu-item {
+  font-size: 2.4rem;
+  padding: 1.2rem 3.2rem;
+}
+.menu-drawer__menu-item--active {
+  color: rgb(var(--color-button));
+  background: transparent;
+}
+
+/* Announcement bar, buttons and footer headings in the heading font */
+.announcement-bar__message,
+.button,
+.footer-block__heading {
+  font-family: var(--font-heading-family);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* Box grouping in cart page + drawer */
+.cart-box-header td { padding: 1.6rem 0 0.4rem; }
+.cart-box-header__inner { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1.6rem; padding: 1rem 1.2rem; background: rgb(var(--color-button)); color: rgb(var(--color-button-text)); }
+.cart-box-header__name { font-family: var(--font-heading-family); text-transform: uppercase; letter-spacing: 0.08em; }
+.cart-box-header__meta { flex: 1; }
+.cart-box-header__remove { border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
+.cart-item--boxed > td:first-child { box-shadow: inset 4px 0 0 rgb(var(--color-button)); padding-left: 1.2rem; }
